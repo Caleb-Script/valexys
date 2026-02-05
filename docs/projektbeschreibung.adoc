@@ -1,0 +1,127 @@
+## 1. Projektziel
+
+Ziel dieses Projekts ist die Entwicklung einer **privaten, interaktiven Valentine-Webseite**, die über einen persönlichen Link geteilt wird.
+Die Webseite soll eine **emotionale, spielerische und romantische User Experience** bieten, bei der die Empfängerin eingeladen wird, auf eine besondere Frage zu antworten und anschließend gemeinsame Aktivitäten auszuwählen.
+
+Der Fokus liegt **nicht auf Funktionalität im klassischen Sinne**, sondern auf **Emotion, Inszenierung und Interaktion**.
+
+## 2. Kernidee
+
+Die Webseite inszeniert eine digitale Liebeskarte, die sich öffnet und folgende Schritte durchläuft:
+
+1. **Intro & Kartenöffnung**
+   Eine visuelle Valentine-Karte wird geöffnet und zeigt eine persönliche Nachricht.
+
+2. **Valentine-Frage**
+   Die Frage *„Möchtest du mein Valentine sein?“* wird gestellt.
+   Zwei Buttons stehen zur Auswahl:
+
+   * **Ja** (groß, prominent)
+   * **Nein** (klein, weicht beim Hover spielerisch aus)
+
+3. **Bestätigung & Celebration**
+   Bei Auswahl von „Ja“ folgt eine kurze, emotionale Bestätigung mit Animationen.
+
+4. **Aktivitäten-Auswahl**
+   Die Nutzerin kann aus einer kuratierten Liste romantischer Aktivitäten auswählen.
+
+5. **Freitext für Wünsche**
+   Zusätzlich kann sie eigene Wünsche oder Ideen in einer Textbox formulieren.
+
+6. **Abschluss & Zusammenfassung**
+   Die Auswahl wird zusammengefasst und mit einer persönlichen Abschlussnachricht beendet.
+
+
+## 3. Zielgruppe
+
+* **Exakt eine Person** (private Nutzung)
+* Mobile-first, aber auch Desktop-fähig
+* Keine öffentlichen Nutzer, keine Accounts
+
+
+## 4. Funktionsumfang
+
+### Funktionale Features
+
+* Interaktive Kartenöffnung
+* Entscheidungsdialog mit spielerischer UI-Logik
+* Mehrstufiger Flow (Wizard-ähnlich)
+* Aktivitäten-Checkliste
+* Freitext-Eingabe für persönliche Wünsche
+* Optionale Speicherung der Auswahl
+
+### Nicht-funktionale Anforderungen
+
+* Sehr kurze Ladezeiten
+* Hohe visuelle Qualität
+* Sanfte Animationen (keine abrupten Wechsel)
+* Barrierearme Bedienung
+* Kein Tracking, keine Werbung
+
+
+## 5. Technologiestack
+
+* **Framework:** Next.js (App Router)
+* **Frontend:** React
+* **UI / Styling:** MUI (Material UI) mit Custom Theme
+* **Animationen:** Framer Motion
+* **State Management:** React Hooks
+* **Typografie:** Google Fonts
+* **Deployment:** Vercel
+* **Datenhaltung (optional):** Supabase
+
+## 6. Design- & UX-Prinzipien
+
+* Emotion > Funktion
+* Wenige, klare Entscheidungen pro Screen
+* Weiche Formen, warme Farben
+* Keine typischen „App-Patterns“
+* Spielerische Micro-Interactions
+* Mobile-First-Design
+
+
+
+## 7. Architekturübersicht
+
+```
+Client (Browser)
+  ↓
+Next.js App
+  ├─ UI (MUI Theme + Components)
+  ├─ Animations (Framer Motion)
+  ├─ State (React Hooks)
+  └─ Optional: Backend (Supabase)
+```
+
+
+
+## 8. Abgrenzung / Nicht-Ziele
+
+* Kein Login / kein Benutzerkonto
+* Keine Mehrsprachigkeit
+* Keine Social-Media-Integration
+* Kein CMS
+* Keine langfristige Wartung vorgesehen
+
+
+
+## 9. Erfolgskriterien
+
+Das Projekt gilt als erfolgreich, wenn:
+
+* Die Webseite emotional anspricht
+* Der Flow intuitiv und flüssig wirkt
+* Die Nutzerin bis zum Ende interagiert
+* Die Experience als persönlich und liebevoll wahrgenommen wird
+
+
+
+## 10. Weiteres Vorgehen
+
+Geplante nächste Schritte:
+
+1. Definition des MUI Themes (Farben, Typografie)
+2. Aufbau der Seitenstruktur
+3. Implementierung des Entscheidungsdialogs
+4. Feinschliff der Animationen
+5. Deployment & Sharing
